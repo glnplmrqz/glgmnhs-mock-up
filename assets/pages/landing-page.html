@@ -14,9 +14,7 @@
     <!-- Poppins and DM Serif Display fonts from Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:wght@400;500;600;700;800&display=swap"/>
 
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
@@ -27,17 +25,21 @@
     <header>
         <!-- Navigation Bar -->
         <nav class="nav-bar" aria-label="Main navigation">
-            <!-- Logo -->
-            <a href="#hero-section" class="brand" aria-label="GLGMNHS home"><img src="../images/glgmnhs logo.png"
-                    alt="GLGMNHS logo" class="logo" /></a>
 
+            <!-- School Logo -->
+            <a href="#hero-section" class="brand" aria-label="GLGMNHS home">
+                <img src="../images/glgmnhs logo.png" alt="GLGMNHS logo" class="logo" />
+            </a>
+
+            <!-- Nav Links -->
             <ul class="nav-links" id="primary-navigation">
-                <li><a href="#about-school">About School</a></li>
+                <li><a href="#vision-mission">Vision & Mission</a></li>
                 <li><a href="#school-events">School Events</a></li>
                 <li><a href="#school-organization">School Organization</a></li>
                 <li><a href="../documents/school-map.pdf" target="_blank">School Map</a></li>
             </ul>
 
+            <!-- Hamburger Menu -->
             <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
                 <span class="sr-only">Open navigation menu</span>
                 <i class="fa-solid fa-bars" aria-hidden="true"></i>
@@ -47,24 +49,22 @@
 
     <!-- Main Content -->
     <main>
+        <!-- Hero Section -->
         <section id="hero-section" class="hero-section">
             <div class="hero-content">
-                <p class="eyebrow">General Licerio Geronimo Memorial National High School</p>
-                <h1>Rooted in purpose.<br /><em>Ready for tomorrow.</em></h1>
-                <p class="hero-description">A learning community where every Licerian is seen, supported, and prepared
-                    to make a difference.</p>
-                <a href="#about-school" class="button button-light">Explore our school</a>
+                <p class="school-name">General Licerio Geronimo Memorial National High School</p>
+                <h1>Rooted in purpose. <em>Ready for tomorrow.</em></h1>
             </div>
-        </section>  
-
-        <section id="about-school">
+        </section>
+        
+        <!-- Mission & Vision Section -->
+        <section id="vision-mission">
             <div class="section-heading">
-                <h2>A school with a<br /><em>clear direction.</em></h2>
-                <p>We build an environment where curiosity becomes confidence and every learner can find their next
-                    step.</p>
+                <h2>A school with a <em>clear direction.</em></h2>
+                <p>We build an environment where curiosity becomes confidence and every learner can find their next step.</p>
             </div>
 
-            <div class="about-grid">
+            <div class="vision-mission-grid">
                 <article class="statement-card statement-card-featured">
                     <h3>Vision</h3>
                     <p>We dream of Filipinos
@@ -72,18 +72,15 @@
                        and whose competencies and values
                        enable them to realize their full potential
                        and contribute meaningfully to building the nation.
-
                        As a learner-centered public institution,
                        the Department of Education continuously improve itself
                        to better service its stakeholders.
-
                     </p>
                 </article>
 
                 <article class="statement-card">
                     <h3>Mission</h3>
                     <p>To protect and promote the right of every Filipino to quality, equitable, culture-based, and complete basic education where:
-
                     Students learn in a child-friendly, gender-sensitive, safe, and motivating environment.
                     Teachers facilitate learning and constantly nurture every learner.
                     Administrators and staff, as stewards of the institution, ensure an enabling and supportive environment for effective learning to happen.
@@ -91,7 +88,7 @@
                     </p>
                 </article>
 
-                <article class="statement-card values-card">
+                <article class="statement-card">
                     <h3>Core values</h3>
                     <ul class="values-list">
                         <li><span>Maka-Diyos</span></li>
@@ -103,11 +100,11 @@
             </div>
         </section>
 
+        <!-- School Events Section -->
         <section id="school-events">
-            <div class="section-heading section-heading-wide">
+            <div class="section-heading">
                 <h2>Many ways to <em>belong.</em></h2>
-                <p>Beyond the classroom, Licerians learn to lead, create, communicate, and care for the community around
-                    them.</p>
+                <p>Beyond the classroom, Licerians learn to lead, create, communicate, and care for the community around them.</p>
             </div>
 
             <div class="events-grid">
@@ -123,7 +120,7 @@
                 <a class="event-card" href="https://www.facebook.com/dzrod77.7" target="_blank" rel="noopener noreferrer"
                     aria-label="Visit News Today on Facebook">
                     <img src="../images/DZROD 77.7 The Licerians News Today - Radio Broadcasting Team.webp"
-                        alt="The Licerians radio broadcasting team" />
+                        alt="The Licerians radio broadcasting team" class="event-image"/>
                     <div class="event-card-content"><span class="event-tag">Broadcasting</span>
                         <h3>News today</h3>
                         <p>Young voices reporting with purpose.</p>
@@ -141,9 +138,10 @@
             </div>
         </section>
 
+        <!-- School Organization Section -->
         <section id="school-organization">
 
-            <div class="section-heading section-heading-wide">
+            <div class="section-heading">
                 <h2>Find your <em>circle.</em></h2>
                 <p>Explore the clubs that turn interests into friendships, skills, and shared accomplishments.</p>
             </div>
@@ -241,6 +239,7 @@
             </nav>
         </div>
     </footer>
+    <script src="../js/refreshLoading.js"></script>
     <script src="../js/script.js"></script>
     <script src="../js/navigation.js"></script>
     <script src="../js/carousel.js"></script>
