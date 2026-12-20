@@ -536,19 +536,11 @@ section:not(.hero-section) {
   }
 
   .hero-section {
-    min-height: 100svh;
     display: flex;
     align-items: center;
     justify-content: center;
     background-position: center;
     background-size: cover;
-    padding: 5rem 1.25rem;
-  }
-
-  .hero-content {
-    width: 100%;
-    margin: 0 auto;
-    text-align: center;
   }
 
   .hero-content h1 {
