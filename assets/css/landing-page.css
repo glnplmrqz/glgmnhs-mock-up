@@ -8,7 +8,6 @@
   --red: #c6011f;
   --ink: #46111b;
   --muted: #65474d;
-  --cream: #fff1f2;
   --paper: #fffafa;
   --line: rgb(70 17 27 / 0.28);
   --yellow-soft: rgb(255, 255, 101);
@@ -21,26 +20,12 @@ html {
 }
 
 body {
-  background: var(--cream);
+  background-color: var(--paper);
+  background-image: radial-gradient(#DD2D4A 1.5px, transparent 1px);
+  background-size: 28px 28px;
   color: var(--ink);
   font-family: "Poppins", sans-serif;
   line-height: 1.6;
-}
-
-.skip-link {
-  background: white;
-  border-radius: 4px;
-  color: var(--ink);
-  left: 1rem;
-  padding: 0.75rem 1rem;
-  position: absolute;
-  top: 1rem;
-  transform: translateY(-150%);
-  z-index: 20;
-}
-
-.skip-link:focus {
-  transform: translateY(0);
 }
 
 a:focus-visible,
@@ -61,6 +46,7 @@ button:focus-visible {
   width: 1px;
 }
 
+/* Navigation Bar */
 .nav-bar {
   background-color: var(--red);
   border-bottom: 3px solid var(--yellow-soft);
@@ -90,7 +76,7 @@ button:focus-visible {
 
 .nav-links {
   display: flex;
-  gap: clamp(0.8rem, 3vw, 2.2rem);
+  gap: 1rem;
   list-style: none;
 }
 
@@ -98,14 +84,11 @@ button:focus-visible {
   align-items: center;
   color: white;
   display: inline-flex;
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.85rem;
   font-weight: 600;
-  letter-spacing: 0.025em;
   min-height: 2.75rem;
   padding: 0.5rem 0.65rem;
   text-decoration: none;
-  text-transform: uppercase;
   transition: color 0.5s ease-in-out;
 }
 
@@ -116,48 +99,6 @@ button:focus-visible {
 /* Hamburger Menu */
 .menu-toggle {
   display: none;
-}
-
-@media (max-width: 900px) {
-  .menu-toggle {
-    align-items: center;
-    background: transparent;
-    border: 0;
-    color: white;
-    cursor: pointer;
-    display: inline-flex;
-    height: 2.75rem;
-    justify-content: center;
-    width: 2.75rem;
-  }
-
-  .nav-bar {
-    flex-wrap: wrap;
-  }
-
-  .nav-links {
-    background: var(--red);
-    display: none;
-    flex-direction: column;
-    gap: 0;
-    left: 0;
-    padding: 0.5rem 1.25rem 1rem;
-    position: absolute;
-    text-align: center;
-    top: 100%;
-    width: 100%;
-    border-bottom: 3px solid var(--yellow-soft);
-  }
-
-  .nav-bar.nav-open .nav-links {
-    display: flex;
-  }
-
-  .nav-links a {
-    display: block;
-    font-size: 1rem;
-    padding: 0.75rem 0;
-  }
 }
 
 /* Hero Section */
@@ -229,12 +170,21 @@ section:not(.hero-section) {
 }
 
 .history-content {
-  border: 4px solid var(--red);
+  background-color: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 4px;
   line-height: 1.75;
   margin: 0 auto;
   max-width: 72ch;
   padding: clamp(1rem, 3vw, 1.75rem);
+  box-shadow: 6px 6px 0 var(--ink);
   text-align: justify;
+  transition: transform 0.3s ease-in;
+  cursor: pointer;
+}
+
+.history-content:hover {
+  transform: scale(1.01);
 }
 
 .history-content p + p {
@@ -247,7 +197,6 @@ section:not(.hero-section) {
 
 /* Vision & Mission Section */
 #vision-mission {
-  background-color: var(--cream);
   background-image: radial-gradient(rgb(70 17 27 / 0.08) 1px, transparent 1px);
   background-size: 18px 18px;
 }
@@ -310,12 +259,12 @@ section:not(.hero-section) {
   padding: clamp(1.75rem, 3vw, 2.75rem);
   text-align: center;
   box-shadow: 6px 6px 0 var(--ink);
-  transition: box-shadow 0.2s ease, transform 0.2s ease;
+  transition: all 0.3s ease-in-out;
 }
 
 .statement-card:hover {
   box-shadow: 8px 8px 0 var(--ink);
-  transform: translate(-2px, -2px);
+  transform: translateY(-3px);
 }
 
 .statement-card h3 {
@@ -333,6 +282,7 @@ section:not(.hero-section) {
   line-height: 1.75;
   max-width: 30rem;
   text-align: center;
+  margin-bottom: 0.75rem;
 }
 
 .values-list {
@@ -370,12 +320,12 @@ section:not(.hero-section) {
   text-decoration: none;
   height: fit-content;
   box-shadow: 6px 6px 0 var(--ink);
-  transition: box-shadow 0.2s ease, transform 0.2s ease;
+  transition: all 0.3s ease-in-out;
 }
 
 .event-card:hover {
   box-shadow: 8px 8px 0 var(--ink);
-  transform: translate(-2px, -2px);
+  transform: translateY(-3px);
 }
 
 .event-card img {
@@ -387,6 +337,7 @@ section:not(.hero-section) {
 
 .event-card-content {
   padding: clamp(1.25rem, 2vw, 1.75rem);
+  text-align: center;
 }
 
 .event-tag {
@@ -419,9 +370,8 @@ section:not(.hero-section) {
 /* School Organization Section */
 #school-organization {
   background-color: var(--ink);
-  background-image: linear-gradient(rgb(255 255 255 / 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(255 255 255 / 0.035) 1px, transparent 1px);
-  background-size: 24px 24px;
+  background-image: radial-gradient(#cbd5e1 0.2px, transparent 1px);
+  background-size: 28px 28px;
   border-bottom: 4px solid var(--red);
   border-top: 4px solid var(--red);
   color: white;
@@ -440,16 +390,7 @@ section:not(.hero-section) {
   box-shadow: 4px 4px 0 var(--red);
 }
 
-.organization-carousel {
-  margin: 0 auto;
-  max-width: 80rem;
-}
-
-.carousel-track {
-  display: grid;
-  grid-template-columns: 1fr;
-}
-
+/* Organization Section */
 .organization-slide {
   color: inherit;
   display: grid;
@@ -496,20 +437,22 @@ section:not(.hero-section) {
   align-self: center;
 }
 
-.organization-slide span {
-  color: var(--yellow-soft);
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 700;
-}
-
 .organization-slide h3 {
   font-size: clamp(2rem, 4vw, 4rem);
+  font-family: var(--font-mono);
+  text-align: center;
+  color: var(--yellow-soft);
   margin: 1rem 0;
 }
 
-.organization-slide p {
-  color: #f0dadd;
+.organization-carousel {
+  margin: 0 auto;
+  max-width: 80rem;
+}
+
+.carousel-track {
+  display: grid;
+  grid-template-columns: 1fr;
 }
 
 .carousel-controls {
@@ -617,15 +560,62 @@ section:not(.hero-section) {
   color: var(--ink);
 }
 
+/* Responsiveness */
 @media (max-width: 960px) {
   .vision-mission-grid,
   .events-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .history-content p {
+    font-size: 0.70rem;
+  }
+
   .statement-card:last-child,
   .event-card-large {
     grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 900px) {
+  .menu-toggle {
+    align-items: center;
+    background: transparent;
+    border: 0;
+    color: white;
+    cursor: pointer;
+    display: inline-flex;
+    height: 2.75rem;
+    justify-content: center;
+    width: 2.75rem;
+  }
+
+  .nav-bar {
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    background: var(--red);
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    left: 0;
+    padding: 0.5rem 1.25rem 1rem;
+    position: absolute;
+    text-align: center;
+    top: 100%;
+    width: 100%;
+    border-bottom: 3px solid var(--yellow-soft);
+  }
+
+  .nav-bar.nav-open .nav-links {
+    display: flex;
+  }
+
+  .nav-links a {
+    display: block;
+    font-size: 1rem;
+    padding: 0.75rem 0;
   }
 }
 
