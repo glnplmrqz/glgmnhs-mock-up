@@ -24,13 +24,16 @@ function initializeCarousel() {
     currentSlide = (index + slides.length) % slides.length;
 
     slides.forEach((slide, slideIndex) => {
-      slide.classList.toggle("is-active", slideIndex === currentSlide);
+      const isActive = slideIndex === currentSlide;
+      slide.classList.toggle("is-active", isActive);
+      slide.setAttribute("aria-hidden", String(!isActive));
+      slide.inert = !isActive;
     });
 
     dotsContainer.querySelectorAll(".carousel-dot").forEach((dot, dotIndex) => {
       const isActive = dotIndex === currentSlide;
       dot.classList.toggle("is-active", isActive);
-      dot.setAttribute("aria-selected", String(isActive));
+      dot.setAttribute("aria-pressed", String(isActive));
     });
   }
 
@@ -38,7 +41,6 @@ function initializeCarousel() {
     const dot = document.createElement("button");
     dot.type = "button";
     dot.className = "carousel-dot";
-    dot.setAttribute("role", "tab");
     dot.setAttribute("aria-label", `Show organization ${slideIndex + 1}`);
     dot.addEventListener("click", () => renderSlide(slideIndex));
     dotsContainer.appendChild(dot);
