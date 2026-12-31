@@ -3,7 +3,7 @@ A modern and responsive school website mock-up for General Licerio Geronimo Memo
 This project is created as a **frontend web design and development mock-up**, focusing on modern UI/UX, responsive layouts, school branding, and accessible navigation.
 
 ## General Licerio Geronimo Memorial National High School Mock-up Website Preview
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ff57796d-c9b5-43a0-85d7-446c855ab6e6" />
+<img width="1920" height="6026" alt="image" src="https://github.com/user-attachments/assets/d9d0fe0c-fdb9-40a3-8cdc-df8975d8227d" />
 
 ## Project Overview
 The GLGMNHS Mock-up is a conceptual school website designed to provide a modern digital presence for the school.
